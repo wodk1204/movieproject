@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>영화 목록 출력</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>인기 영화 목록</h1>
+    <p>관리자 : 김재아</p>
+  </header>
+
+  <main class="container">
+    <button id="loadMovieBtn" class="btn" type="button">영화 목록 보기</button>
+
+    <!-- 2교시에서는 API 응답 JSON을 이 영역에 그대로 출력해 구조를 확인합니다. -->
+    <pre id="movieConsole" class="code-box">2교시에서는 API 결과가 여기에 표시됩니다.</pre>
+
+    <!-- 3교시에서는 영화 데이터를 카드 형태로 이 영역에 출력합니다. -->
+    <section id="movieList" class="movie-list"></section>
+  </main>
+
+  <!-- 2교시: js/lesson02-tmdb.js / 3교시: js/lesson03-render-movies.js 중 하나로 교체 -->
+  <script src="js/lesson03-render-movies.js"></script>
+  <!-- /<script src="js/lesson02-tmdb.js"></script> -->
+</body>
+</html>
